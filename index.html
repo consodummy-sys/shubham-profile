@@ -46,6 +46,21 @@ figure{margin:0}
 #global .jr .shot img{width:100%;height:auto!important;max-width:100%}
 #global .jr figcaption{position:static;background:none;padding:6px 2px 0;text-align:center;color:inherit}
 #stage article img{width:auto!important;height:auto!important;max-width:100%;max-height:210px;display:block;margin-inline:auto}
+</style><style>
+.cursor-dot,.cursor-ring{position:fixed;left:0;top:0;z-index:9999;pointer-events:none;border-radius:50%;transform:translate3d(-100px,-100px,0)}
+.cursor-dot{width:6px;height:6px;margin:-3px 0 0 -3px;background:#7c6cff;box-shadow:0 0 0 1px rgba(255,255,255,.75)}
+.cursor-ring{width:34px;height:34px;margin:-17px 0 0 -17px;border:1.5px solid #9a8dff;box-shadow:0 0 0 1px rgba(255,255,255,.45);transition:width .25s,height .25s,margin .25s,background-color .25s,border-color .25s}
+.cursor-ring.is-hover{width:56px;height:56px;margin:-28px 0 0 -28px;background:rgba(124,108,255,.12);border-color:#7c6cff}
+.cursor-ring.is-down{width:26px;height:26px;margin:-13px 0 0 -13px}
+.has-cursor,.has-cursor *{cursor:none!important}
+.has-cursor dialog[open],.has-cursor dialog[open] *{cursor:auto!important}
+/* calmer hover: no jumping or zooming */
+.btn:hover,.soc:hover{transform:none}
+.gal .shot:hover,.shot:hover{transform:none}
+.press .shot:hover img,.shot:hover img{transform:none}
+.play:hover i{scale:1}
+.shot img{transition:filter .3s}
+.shot:hover img{filter:brightness(1.07)}
 </style></head>
 <body>
 
@@ -300,10 +315,6 @@ const along=(t,d)=>{let k=1;while(k<3&&t.len[k]<d)k++;const q=(d-t.len[k-1])/(t.
 function burst(x,y,n){for(let i=0;i<n;i++){const a=Math.random()*6.28,v=40+Math.random()*190;sparks.push({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v,l:1,c:Math.random()<.4?'255,200,130':'170,240,255'})}
   if(sparks.length>420)sparks.splice(0,sparks.length-420)}
 function point(cx,cy,n){const r=hero.getBoundingClientRect(),x=cx-r.left,y=cy-r.top;if(y<0||y>H)return;px=x;py=y;last=performance.now();burst(x,y,n)}
-hero.addEventListener('pointermove',e=>{if(e.pointerType==='mouse')point(e.clientX,e.clientY,3)});
-hero.addEventListener('pointerdown',e=>{if(e.pointerType==='mouse')point(e.clientX,e.clientY,34)});
-hero.addEventListener('touchstart',e=>point(e.touches[0].clientX,e.touches[0].clientY,34),{passive:true});
-hero.addEventListener('touchmove',e=>point(e.touches[0].clientX,e.touches[0].clientY,4),{passive:true});
 function ring(t){
   const h=hero.getBoundingClientRect(),r=vis.getBoundingClientRect();
   const x=r.left-h.left+r.width/2,y=r.top-h.top+r.height*.45,R=Math.min(r.height*(W>760?.37:.46),W*.4);
@@ -422,5 +433,19 @@ all('.nums b[data-n]').forEach(b=>{const text=b.textContent;b.textContent='';b.s
   new IntersectionObserver(e=>{if(e[0].intersectionRatio>=.9)roll(true)},{threshold:.9,rootMargin:'0px 0px -18% 0px'}).observe(b);
   new IntersectionObserver(e=>{if(!e[0].isIntersecting)roll(false)}).observe(b)});
 </script>
-</body>
+<script>
+(()=>{if(!matchMedia('(hover:hover) and (pointer:fine)').matches||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+const dot=document.createElement('div'),ring=document.createElement('div');dot.className='cursor-dot';ring.className='cursor-ring';
+document.body.append(dot,ring);
+const root=document.documentElement;let x=-100,y=-100,rx=-100,ry=-100,raf=0;
+const move=()=>{rx+=(x-rx)*.18;ry+=(y-ry)*.18;ring.style.transform=`translate3d(${rx}px,${ry}px,0)`;
+raf=Math.abs(x-rx)+Math.abs(y-ry)>.1?requestAnimationFrame(move):0};
+const show=v=>{dot.style.opacity=ring.style.opacity=v?1:0;root.classList.toggle('has-cursor',v)};
+addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;x=e.clientX;y=e.clientY;show(!document.querySelector('dialog[open]'));
+dot.style.transform=`translate3d(${x}px,${y}px,0)`;ring.classList.toggle('is-hover',!!e.target.closest('a,button,summary,input,[role=button]'));
+if(!raf)raf=requestAnimationFrame(move)},{passive:true});
+addEventListener('pointerdown',()=>ring.classList.add('is-down'));addEventListener('pointerup',()=>ring.classList.remove('is-down'));
+root.addEventListener('mouseleave',()=>show(false));
+addEventListener('blur',()=>show(false))})();
+</script></body>
 </html>
