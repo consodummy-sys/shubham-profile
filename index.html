@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CA Shubham Patel, Founder of Conso Innovations</title>
+<meta name="claude:search" content="Scrolling profile website of CA Shubham Patel with his portrait against a rotating 3D network, professional profile, qualifications, achievements, books, photo wall, videos and contact links. Bright, light design with indigo and coral.">
+<style>
+@font-face{font-family:BG;font-weight:700;font-display:swap;src:url(assets/bg700.woff2)}
+@font-face{font-family:BG;font-weight:800;font-display:swap;src:url(assets/bg800.woff2)}
+@font-face{font-family:PJ;font-weight:400;font-display:swap;src:url(assets/pj400.woff2)}
+@font-face{font-family:PJ;font-weight:600;font-display:swap;src:url(assets/pj600.woff2)}
+:root{--bg:#F8F9FF;--text:#10134A;--mute:#565E85;--line:#E1E4F6;--blue:#3D2BF5;--coral:#FF5A36;--mint:#00A99A;--grad:linear-gradient(100deg,#3D2BF5,#B02BD8 48%,#FF5A36)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{background:var(--bg);color:var(--text);font:400 16px/1.65 PJ,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%;height:auto}
+a:focus-visible,button:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+h1,h2,h3{font-family:BG,PJ,sans-serif;font-weight:800;line-height:1.02;letter-spacing:-.025em}
+h2{font-size:clamp(38px,6.6vw,84px)}h3{font-size:clamp(21px,2.2vw,28px);line-height:1.12}
+.wrap{width:min(1180px,100% - 36px);margin-inline:auto}
+section{padding:110px 0;position:relative}@media(max-width:760px){section{padding:76px 0}}
+.glass{background:rgba(255,255,255,.78);border:1px solid #fff;border-radius:28px;box-shadow:0 24px 60px rgba(61,43,245,.12)}
+.btn{font:600 14px PJ,sans-serif;color:var(--text);background:#fff;border:1px solid var(--line);border-radius:99px;padding:13px 22px;cursor:pointer;display:inline-block;transition:transform .2s,border-color .2s}
+.btn:hover{transform:translateY(-2px);border-color:var(--blue)}.btn.gold{background:var(--grad);color:#fff;border-color:transparent}
+.rv{transition:opacity .8s,transform .8s cubic-bezier(.2,.8,.2,1)}.rv.off{opacity:0;transform:translateY(40px) scale(.97)}
+figure{margin:0}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+<style>
+#gallery h3{margin:34px auto 14px;max-width:760px;font-size:22px;text-align:left}
+.jr{max-width:760px;margin-inline:auto}
+.jr{display:flex;gap:8px;margin:0 auto 8px;align-items:flex-start}
+.jr figure{flex:var(--r) var(--r) 0;min-width:0;margin:0}
+.jr .shot{display:block;position:relative;width:100%;margin:0;animation:none;box-shadow:none;border-radius:14px;overflow:hidden}
+.jr .shot:hover{transform:none;animation:none}
+#gallery .jr .shot img{width:100%;height:auto!important;max-width:100%;display:block;border-radius:14px}
+.jr figcaption{position:absolute;left:0;right:0;bottom:0;padding:26px 10px 9px;text-align:left;font-size:11.5px;line-height:1.3;font-weight:600;color:#fff;background:linear-gradient(transparent,rgba(10,12,48,.82))}
+.jr figure:only-child[style*="--r:0."]{flex:0 1 420px;margin:0 auto}
+</style><style>
+.jr,#gallery h3{max-width:620px}
+#gallery .jr figcaption{font-size:10.5px;padding:22px 8px 7px}
+#gallery .jr figure:only-child{flex:0 1 auto;width:calc(min(100%, var(--r) * 260px));margin:0 auto}
+#global .jr{margin-bottom:14px}
+#global .jr figure{margin:0}
+#global .jr .shot img{width:100%;height:auto!important;max-width:100%}
+#global .jr figcaption{position:static;background:none;padding:6px 2px 0;text-align:center;color:inherit}
+#stage article img{width:auto!important;height:auto!important;max-width:100%;max-height:210px;display:block;margin-inline:auto}
+</style></head>
+<body>
+
+<style>
+#bar{position:fixed;left:0;top:0;height:3px;width:100%;background:var(--grad);transform-origin:0 0;transform:scaleX(0);z-index:30}
+header{position:fixed;z-index:20;top:12px;left:50%;transform:translateX(-50%);width:max-content;max-width:calc(100% - 20px);background:rgba(255,255,255,.82);box-shadow:0 10px 30px rgba(61,43,245,.14);backdrop-filter:blur(16px);border:1px solid var(--line);border-radius:99px;padding:6px;transition:translate .35s}
+header.gone{translate:0 -160%}
+header:focus-within{translate:0 0}
+nav{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;white-space:nowrap}
+nav a{padding:8px 14px;border-radius:99px;font-size:13px;font-weight:600;color:var(--mute)}
+nav a.on{background:var(--blue);color:#fff}
+.hero{position:relative;height:100vh;height:100svh;min-height:640px;overflow:hidden;isolation:isolate}
+.aura{position:absolute;inset:-20%;z-index:-2;background:radial-gradient(34% 40% at 28% 30%,#D3CCFF,transparent),radial-gradient(30% 36% at 76% 30%,#FFCDBB,transparent),radial-gradient(36% 34% at 64% 80%,#BDF0E8,transparent);animation:drift 16s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translate(6%,-5%) rotate(8deg) scale(1.08)}}
+.floor{position:absolute;left:-40%;right:-40%;bottom:-4%;height:42%;z-index:-1;background:repeating-linear-gradient(90deg,rgba(61,43,245,.22) 0 1px,transparent 1px 70px),repeating-linear-gradient(0deg,rgba(61,43,245,.22) 0 1px,transparent 1px 70px);transform:perspective(420px) rotateX(62deg);transform-origin:50% 100%;-webkit-mask:linear-gradient(transparent,#000 70%);mask:linear-gradient(transparent,#000 70%);animation:floor 3s linear infinite}
+@keyframes floor{to{background-position:0 70px,0 70px}}
+.vis{position:absolute;right:2vw;bottom:0;height:92%;aspect-ratio:3/4;max-width:54vw}
+.vis canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.vis img{position:absolute;bottom:0;left:50%;translate:-50% 0;height:96%;width:auto;max-width:none;filter:drop-shadow(0 0 40px rgba(255,255,255,.9));animation:arrive 1.4s cubic-bezier(.2,.8,.2,1) backwards}
+@keyframes arrive{from{opacity:0;translate:-50% 60px}}
+.copy{position:absolute;left:max(18px,calc((100vw - 1240px)/2));top:50%;translate:0 -50%;width:min(620px,52vw);z-index:2}
+.gem{display:inline-block;font:700 14px/1 BG,sans-serif;color:#5A3B00;background:linear-gradient(100deg,#FFE7A6,#FFC24B);border-radius:99px;padding:10px 16px;margin-bottom:14px;box-shadow:0 10px 24px rgba(255,170,30,.3)}
+.deg{margin-top:12px;font-weight:600;font-size:15px;white-space:nowrap}.deg abbr{text-decoration:none}
+.kick{font:700 clamp(18px,2vw,24px)/1.3 BG,sans-serif;margin-bottom:16px}
+.hero h1{font-size:clamp(56px,8vw,126px);line-height:.9;letter-spacing:-.048em}
+.hero h1 span{display:block;animation:rise 1s cubic-bezier(.2,.8,.2,1) backwards}
+.hero h1 span:nth-child(2){animation-delay:.12s;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:.08em}
+@keyframes rise{from{opacity:0;translate:0 60px}}
+.swap{display:grid;font:700 clamp(20px,2.4vw,30px)/1.5 BG,sans-serif;color:var(--blue);margin-top:12px}
+.swap span{grid-area:1/1;opacity:0;translate:0 10px;transition:opacity .9s ease,translate .9s cubic-bezier(.22,.61,.36,1)}.swap span.on{opacity:1;translate:0 0;transition-delay:.45s}.swap span.out{translate:0 -10px}
+.sub{margin-top:12px;max-width:42ch;color:var(--mute)}
+.acts{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px;align-items:center}
+.soc{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;color:#fff;transition:transform .2s}.soc:hover{transform:translateY(-3px) scale(1.06)}
+.soc.li{background:#0A66C2}.soc.ig{background:linear-gradient(45deg,#F58529,#DD2A7B 55%,#8134AF)}
+.mail{margin-top:24px;font-size:clamp(17px,2.4vw,22px)}.mail a{font-weight:600;text-decoration:underline;white-space:nowrap}
+@media(max-width:760px){.hero{min-height:620px}.vis{right:auto;left:50%;translate:-50% 0;top:78px;bottom:auto;height:62%;max-width:100vw;width:100vw;aspect-ratio:auto}
+.copy{left:18px;right:18px;width:auto;top:auto;bottom:22px;translate:0 0}.kick{margin-bottom:8px;font-size:16px}.hero h1{font-size:clamp(44px,14vw,64px)}.swap{margin-top:10px;text-align:center}.copy{text-align:center}.copy .acts{justify-content:center}.sub{display:none}.acts{margin-top:14px}}
+.kinetic{padding:44px 0;overflow:hidden}
+.kinetic div{display:flex;gap:.5em;width:max-content;white-space:nowrap;font:800 clamp(46px,9vw,128px)/1.12 BG,sans-serif;letter-spacing:-.035em;will-change:transform}
+.kinetic span:nth-child(odd){color:var(--blue)}.kinetic span:nth-child(even){color:transparent;-webkit-text-stroke:1.5px var(--text)}
+</style>
+<div id="bar"></div>
+<header><nav aria-label="Sections"><a href="#about">Profile</a><a href="#wins">Awards</a><a href="#global">Global</a><a href="#books">Books</a><a href="#stage">Talks</a><a href="#gallery">Photos</a><a href="#contact">Contact</a></nav></header>
+<canvas id="sky" aria-hidden="true"></canvas>
+<button type="button" id="next" aria-label="Scroll to the next section"><span class="t">Scroll</span><i></i></button>
+<div class="launch"><div class="hero" id="top"><div class="aura"></div><canvas id="fx" aria-hidden="true"></canvas>
+<div class="vis" role="img" aria-label="CA Shubham Patel"><img src="assets/me.webp" width="900" height="1206" alt="" fetchpriority="high"></div>
+<div class="copy"><h1><span>CA Shubham</span><span>Patel</span></h1>
+<p class="deg">FCA, DISA, FAFD, AICA L2, CCA, B.Com, LL.B (I), <span>CF (London School of Business)</span></p>
+<div class="swap" aria-label="Chartered Accountant, AI Innovation Leader, International Speaker, International Tax Expert, DPDP Consultant, Founder, Conso Innovations"><span aria-hidden="true" class=on>Chartered Accountant</span><span aria-hidden="true">AI Innovation Leader</span><span aria-hidden="true">International Speaker</span><span aria-hidden="true">International Tax Expert</span><span aria-hidden="true">DPDP Consultant</span><span aria-hidden="true">Founder, Conso Innovations</span></div>
+<div class="acts"><a class="soc li" href="https://www.linkedin.com/in/ca-shubham-patel/" target="_blank" rel="noopener" title="Follow on LinkedIn"><svg role="img" aria-label="LinkedIn" viewBox="0 0 448 512" width="30" height="30" fill="currentColor"><path d="M100.3 448l-92.9 0 0-299.1 92.9 0 0 299.1zM53.8 108.1C24.1 108.1 0 83.5 0 53.8 0 39.5 5.7 25.9 15.8 15.8s23.8-15.8 38-15.8 27.9 5.7 38 15.8 15.8 23.8 15.8 38c0 29.7-24.1 54.3-53.8 54.3zM447.9 448l-92.7 0 0-145.6c0-34.7-.7-79.2-48.3-79.2-48.3 0-55.7 37.7-55.7 76.7l0 148.1-92.8 0 0-299.1 89.1 0 0 40.8 1.3 0c12.4-23.5 42.7-48.3 87.9-48.3 94 0 111.3 61.9 111.3 142.3l0 164.3-.1 0z"/></svg></a><a class="soc ig" href="https://www.instagram.com/ca.shubham.patel/" target="_blank" rel="noopener" title="Follow on Instagram"><svg role="img" aria-label="Instagram" viewBox="0 0 448 512" width="32" height="32" fill="currentColor"><path d="M224.3 141a115 115 0 1 0 -.6 230 115 115 0 1 0 .6-230zm-.6 40.4a74.6 74.6 0 1 1 .6 149.2 74.6 74.6 0 1 1 -.6-149.2zm93.4-45.1a26.8 26.8 0 1 1 53.6 0 26.8 26.8 0 1 1 -53.6 0zm129.7 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM399 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"/></svg></a></div><a class="cue" href="#about">Scroll to see my journey<i></i></a></div></div>
+
+<style>
+.hero{background:radial-gradient(120% 80% at 70% 20%,#4B2BF0,#22128F 48%,#0E0A4A);color:#fff}
+.aura{background:radial-gradient(30% 34% at 70% 28%,rgba(65,230,255,.38),transparent),radial-gradient(30% 36% at 20% 76%,rgba(255,90,54,.34),transparent),radial-gradient(34% 34% at 80% 80%,rgba(200,60,230,.45),transparent)}
+.floor{height:44%;background:repeating-linear-gradient(90deg,rgba(96,232,255,.4) 0 1px,transparent 1px 70px),repeating-linear-gradient(0deg,rgba(96,232,255,.4) 0 1px,transparent 1px 70px)}
+@keyframes spin{to{rotate:1turn}}
+.vis img{filter:drop-shadow(0 0 26px rgba(99,235,255,.5))}
+.hero h1{text-shadow:0 8px 40px rgba(8,4,50,.6)}
+.hero h1 span:nth-child(2){background:linear-gradient(100deg,#63EBFF,#C58BFF 55%,#FF8A65);-webkit-background-clip:text;background-clip:text;text-shadow:none}
+.hero .deg{margin-top:12px;border:0;padding:0;color:#E6E3FF;font-weight:600;font-size:clamp(10px,3.1vw,17px);white-space:nowrap}
+.hero .swap{color:#7FF0FF}
+.soc{width:64px;height:64px;box-shadow:0 0 0 2px rgba(255,255,255,.85),0 0 28px rgba(99,235,255,.65)}
+.hero .acts{gap:22px;margin-top:20px}
+.cue{display:inline-flex;flex-direction:column;align-items:center;gap:4px;margin-top:20px;font-size:12px;font-weight:600;color:#CFF8FF}
+.cue i{width:11px;height:11px;border:solid #63EBFF;border-width:0 2px 2px 0;rotate:45deg;animation:nudge 1.4s ease-in-out infinite}
+@keyframes nudge{50%{translate:0 6px}}
+@media(max-width:760px){.hero{min-height:680px}.vis{top:72px;height:58%}.copy{bottom:12px}</style>
+</div>
+<div class="kinetic" aria-label="Areas of work"><div data-k="-1"><span>Artificial Intelligence</span><span>Taxation</span><span>Finance</span><span>Audit</span><span>Virtual CFO</span></div><div data-k="1"><span>Data Protection</span><span>NRI Advisory</span><span>Education</span><span>Entrepreneurship</span><span>DPDP Act</span></div></div>
+
+<style>
+.about h2{margin-bottom:34px}
+.say p{font:700 clamp(23px,3.2vw,42px)/1.38 BG,sans-serif;letter-spacing:-.018em;margin-bottom:.9em;max-width:30ch}
+.say{columns:1}.say span{opacity:.14;transition:opacity .25s}.say span.lit{opacity:1}
+.about .wrap{display:grid;grid-template-columns:.7fr 1.6fr;gap:40px;align-items:start}
+.about h2{position:sticky;top:96px}
+.say p.gemline{background:linear-gradient(100deg,#FFEDB8,#FFD36B);color:#3D2A00;border-radius:22px;padding:20px 24px;box-shadow:0 18px 40px rgba(255,180,40,.28)}
+.deg{font-weight:600;font-size:clamp(10px,3.1vw,16px);white-space:nowrap;margin-top:28px;padding-top:18px;border-top:1px solid var(--line)}.deg abbr{text-decoration:none}
+.lead{color:var(--mute);margin-top:16px;max-width:52ch}
+@media(max-width:860px){.about .wrap{grid-template-columns:1fr;gap:0}.about h2{position:static}}
+</style>
+<section class="about" id="about"><div class="wrap"><h2>Profile</h2><div><div class="say"><p>CA Shubham Patel is a Chartered Accountant, AI innovation leader, international speaker and international tax expert.</p><p class="gemline">ICAI recognised him as one of the GEMS of CA Profession on 26 January 2026.</p><p>He is the Founder of CONSO, an AI-powered consultancy and business automation venture, ICAI Faculty for AICA Level 1 and Level 2, and Core Member of the Sub-Committee for Implementation of Artificial Intelligence, WIRC of ICAI, for FY 2025-26. He also advises on data protection as a DPDP consultant.</p><p>He has delivered more than 200 seminars, workshops and corporate training programmes, reaching over 40,000 professionals across India and globally. He is the author of 7 books.</p></div></div></div></section>
+
+<style>
+.nums{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:90px}
+.nums div{padding:26px}.nums div:nth-child(2) b{background:none;color:var(--coral)}.nums div:nth-child(3) b{color:var(--mint)}.nums b{display:block;font:800 clamp(40px,5.4vw,70px)/1 BG,sans-serif;color:var(--blue);font-variant-numeric:tabular-nums}.nums span{color:var(--mute);font-size:14px}
+.gemf{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center;padding:clamp(24px,4vw,56px);border-radius:36px;background:linear-gradient(140deg,#FFF3CC,#FFD36B);color:#3D2A00;box-shadow:0 30px 70px rgba(255,180,40,.3)}
+.gemf h2{font-size:clamp(40px,5.6vw,76px)}.gemf p{margin-top:18px;font-size:18px;max-width:36ch}.gemf img{width:100%;border-radius:22px;box-shadow:0 24px 50px rgba(61,42,0,.3)}
+@media(max-width:760px){.nums{grid-template-columns:1fr 1fr;margin-bottom:56px}.nums div{padding:18px}.gemf{grid-template-columns:1fr;gap:24px}}
+</style>
+<section id="wins"><div class="wrap">
+<div class="nums"><div class="glass rv"><b data-n="10">10+</b><span>years of experience</span></div><div class="glass rv"><b data-n="200">200+</b><span>seminars and programmes</span></div><div class="glass rv"><b data-n="40000">40,000+</b><span>professionals reached</span></div><div class="glass rv"><b data-n="7" data-plain>7</b><span>books authored</span></div></div>
+<div class="gemf rv"><div><h2>GEMS of CA Profession</h2><p>Recognised by the Institute of Chartered Accountants of India on 26 January 2026 at ICAI Tower, Mumbai.</p></div><figure><img src="assets/gems.webp" width="1588" height="830" alt="CA Shubham Patel receiving the GEMS of CA Profession recognition" loading="lazy"></figure></div></div></section>
+
+<style>
+.global{background:radial-gradient(90% 60% at 80% 0,#3D2BF5,#130C63 60%,#0E0A4A);color:#fff;overflow:hidden}
+.global .lead{color:#D9D5FF}
+.lands{list-style:none;margin:34px 0 14px}
+.lands li{font:800 clamp(48px,10vw,132px)/1.08 BG,sans-serif;letter-spacing:-.035em;border-bottom:1px solid rgba(255,255,255,.18);transition:translate .9s cubic-bezier(.2,.8,.2,1),opacity .9s}
+.lands li:nth-child(even){text-align:right;color:#7FF0FF}
+.lands li.off{opacity:0;translate:-80px 0}.lands li:nth-child(even).off{translate:80px 0}
+.more{font:700 clamp(20px,3vw,32px) BG,sans-serif;color:#FFB39E}
+.duo{display:grid;grid-template-columns:1fr 1.6fr;gap:18px;margin-top:44px;align-items:start}.duo .wide{grid-column:1/-1}.duo .small{width:min(300px,62%);margin-inline:auto;grid-column:1/-1;text-align:center}
+figure.ph img{width:100%;border-radius:22px;box-shadow:0 24px 50px rgba(8,4,50,.3)}figure.ph figcaption{margin-top:10px;font-size:14px;font-weight:600}
+.lg{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:40px;align-items:start;perspective:1200px}
+.lg figure{transition:transform .9s cubic-bezier(.2,.8,.2,1),opacity .9s;transform-origin:50% 100%}.lg figure.off{opacity:0;transform:rotateX(28deg) translateY(50px) scale(.92)}
+@media(max-width:760px){.duo,.lg{grid-template-columns:1fr}}
+</style>
+<section class="global" id="global"><div class="wrap"><h2>International speaker</h2><p class="lead">NRI and International Taxation, for audiences across borders.</p>
+<ul class="lands"><li class="rv">Dubai</li><li class="rv">Abu Dhabi</li><li class="rv">Oman</li><li class="rv">Bahrain</li><li class="rv">Kenya</li><li class="rv">Tanzania</li></ul><p class="more">and many more</p><div class="jr"><figure style="--r:1.064" class="ph wide"><button type="button" class="shot" data-cap="Speaking in Dubai"><img src="assets/g_dubai_b.webp" width="936" height="880" alt="Speaking in Dubai" loading="lazy"></button><figcaption>Speaking in Dubai</figcaption></figure><figure style="--r:0.633" class="ph tall"><button type="button" class="shot" data-cap="Abu Dhabi, UAE"><img src="assets/abudhabi.webp" width="972" height="1536" alt="Abu Dhabi, UAE" loading="lazy"></button><figcaption>Abu Dhabi, UAE</figcaption></figure></div><div class="jr"><figure style="--r:1.298" class="ph wide"><button type="button" class="shot" data-cap="Dar es Salaam (Tanzania) Chapter of ICAI"><img src="assets/tanzania.webp" width="1600" height="1233" alt="Dar es Salaam (Tanzania) Chapter of ICAI" loading="lazy"></button><figcaption>Dar es Salaam (Tanzania) Chapter of ICAI</figcaption></figure><figure style="--r:0.811" class="ph tall"><button type="button" class="shot" data-cap="Nivesh Milan, Oman"><img src="assets/oman_3.webp" width="404" height="498" alt="Nivesh Milan, Oman" loading="lazy"></button><figcaption>Nivesh Milan, Oman</figcaption></figure></div></div></section>
+<section id="leaders"><div class="wrap"><h2>With public leaders</h2><div class="lg"><figure class="ph rv"><button type="button" class="shot" data-cap="With Shri Piyush Goyal, Union Minister of Commerce and Industry"><img src="assets/goyal.webp" width="1201" height="1600" alt="With Shri Piyush Goyal, Union Minister of Commerce and Industry" loading="lazy"></button><figcaption>With Shri Piyush Goyal, Union Minister of Commerce and Industry</figcaption></figure><figure class="ph rv"><button type="button" class="shot" data-cap="Regional Conference, Kota, with Lok Sabha Speaker Shri Om Birla"><img src="assets/kota.webp" width="1327" height="1383" alt="Regional Conference, Kota, with Lok Sabha Speaker Shri Om Birla" loading="lazy"></button><figcaption>Regional Conference, Kota, with Lok Sabha Speaker Shri Om Birla</figcaption></figure><figure class="ph rv"><button type="button" class="shot" data-cap="With Dr. Pramod Sawant, Chief Minister of Goa"><img src="assets/sawant.webp" width="986" height="882" alt="With Dr. Pramod Sawant, Chief Minister of Goa" loading="lazy"></button><figcaption>With Dr. Pramod Sawant, Chief Minister of Goa</figcaption></figure><figure class="ph rv"><button type="button" class="shot" data-cap="With Shri Bhajan Lal Sharma, Chief Minister of Rajasthan"><img src="assets/sharma.webp" width="1164" height="1056" alt="With Shri Bhajan Lal Sharma, Chief Minister of Rajasthan" loading="lazy"></button><figcaption>With Shri Bhajan Lal Sharma, Chief Minister of Rajasthan</figcaption></figure></div></div></section>
+
+<style>
+.bg2{display:grid;grid-template-columns:1fr 1.1fr;gap:50px;align-items:center}
+.bg2 ul{list-style:none;margin-top:28px}.bg2 li{border-top:1px solid var(--line);padding:13px 0;font-weight:600}
+.shelf{display:flex;gap:18px;justify-content:center;perspective:1100px}
+.bk{flex:1;max-width:200px;min-width:0;animation:float 7s ease-in-out infinite}.bk:nth-child(2){animation-delay:-2.3s}.bk:nth-child(3){animation-delay:-4.6s}
+.bk img{width:100%;border-radius:8px;box-shadow:0 30px 50px rgba(16,19,74,.25);transform:translateX(calc(var(--open,0) * var(--x))) rotateY(calc(var(--open,0) * var(--ry))) rotate(calc(var(--open,0) * var(--rz)))}.bk:nth-child(1){--x:105%;--ry:38deg;--rz:-9deg}.bk:nth-child(2){--x:0%;--ry:0deg;--rz:0deg;position:relative;z-index:2}.bk:nth-child(3){--x:-105%;--ry:-38deg;--rz:9deg}
+@keyframes float{50%{translate:0 -18px}}
+@media(max-width:860px){.bg2{grid-template-columns:1fr}.shelf{gap:10px}}
+</style>
+<section id="books"><div class="wrap bg2"><div><h2>Author of 7 books</h2><p class="lead">Including:</p><ul><li>The Impact of AI on Indian Economy</li><li>AI Law and the Chartered Accountant</li><li>AI Essentials for Chartered Accountants</li><li>DPDP Act (publication)</li><li>Goa Startup Policy (publication)</li></ul></div><div class="shelf rv"><div class="bk"><img src="assets/bk1.webp" width="529" height="728" alt="AI Law and the Chartered Accountant" loading="lazy"></div><div class="bk"><img src="assets/bk3.webp" width="549" height="746" alt="The Impact of AI on Indian Economy" loading="lazy"></div><div class="bk"><img src="assets/bk2.webp" width="513" height="717" alt="Goa MSME policy publication" loading="lazy"></div></div></div></section>
+
+<style>
+.stage{padding:0;background:linear-gradient(135deg,#3D2BF5,#7A24D6);color:#fff}
+.stage .lead{color:#E4E0FF}
+.pin{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;display:flex;flex-direction:column;justify-content:center;gap:24px;padding-top:30px}
+#track{display:flex;gap:22px;width:max-content;padding-inline:max(18px,calc((100vw - 1180px)/2));will-change:transform}
+#track article{width:min(560px,82vw);padding:16px 16px 22px;background:#fff;color:var(--text);border-radius:28px;box-shadow:0 30px 60px rgba(10,8,70,.35)}
+#track img{width:auto;max-width:100%;height:38vh;object-fit:contain;margin-inline:auto;border-radius:16px;margin-bottom:18px}
+#track p{color:var(--mute);margin-top:8px;font-size:14px}
+#track figure{margin-bottom:18px}#track figure img{margin:0 auto}#track figcaption{text-align:center}#track figcaption{font-size:12px;color:var(--mute);margin-top:8px}
+#track .word{width:100%;height:calc(min(40vh,330px) + 27px);border-radius:16px;background:var(--grad);color:#fff;display:grid;place-items:center;font:800 clamp(44px,6vw,72px)/1 BG,sans-serif;margin-bottom:18px}
+@media(prefers-reduced-motion:reduce){.stage{height:auto!important;padding:80px 0}.pin{position:static;height:auto}#track{flex-wrap:wrap;width:auto;transform:none!important}}
+</style>
+<section class="stage" id="stage"><div class="pin"><div class="wrap"><h2>Speaking and training</h2></div><div id="track"><article><figure><img src="assets/aiconf.webp" width="1067" height="1600" alt="National Conference on AI" loading="lazy"><figcaption>National Conference on AI</figcaption></figure><h3>ICAI conferences and AI summits</h3><p>National and Regional Conferences and AI Innovation Summits. Also a featured speaker at Taxmann.</p></article><article><figure><img src="assets/panel.webp" width="1067" height="1600" alt="On a panel" loading="lazy"><figcaption>On a panel</figcaption></figure><h3>Panels and summits</h3><p>Conversations on AI, finance and the future of the profession.</p></article><article><figure><img src="assets/ahd_1.webp" width="576" height="542" alt="Session in Ahmedabad" loading="lazy"><figcaption>Session in Ahmedabad</figcaption></figure><h3>Corporate training and seminars</h3><p>Listed companies, PSUs, corporate houses and professional associations.</p></article><article><figure><img src="assets/parul_1.webp" width="1024" height="1536" alt="Parul University" loading="lazy"><figcaption>Parul University</figcaption></figure><h3>Universities</h3><p>Sessions at universities and conferences for CA students.</p></article></div></div></section>
+
+<style>
+.gal{overflow:hidden}.gal .tilt{rotate:-3deg;width:108%;margin-left:-4%;margin-top:44px}
+.row{overflow:hidden;padding:10px 0}.belt{display:flex;width:max-content;animation:slide 90s linear infinite}.back .belt{animation-direction:reverse}
+.set{display:flex;gap:16px;padding-right:16px}
+.shot{border:0;background:none;padding:0;cursor:zoom-in;flex:none}
+.gal .shot{animation:breathe 12s ease-in-out infinite}.gal .shot:nth-child(3n+2){animation-delay:-4s}.gal .shot:nth-child(3n){animation-delay:-8s}
+.gal .shot img{height:220px;width:auto;max-width:none;border-radius:14px}
+.gal .shot:hover{animation:none;transform:scale(1.08);position:relative;z-index:2}
+.gal.still .belt,.gal.still .shot{animation-play-state:paused}
+@keyframes slide{to{transform:translateX(-50%)}}@keyframes breathe{0%,70%,100%{transform:scale(1)}85%{transform:scale(1.07)}}
+@media(max-width:760px){.gal .shot img{height:150px}.set{gap:10px;padding-right:10px}}
+@media(prefers-reduced-motion:reduce){.row{overflow-x:auto}#toggle{display:none}}
+</style>
+<section class="gal" id="gallery"><div class="wrap"><h2>Moments from the stage</h2><p class="lead">Including Startup Mahakumbh 2025 at Bharat Mandapam, where I represented CONSO, and the ICAI AI Hackathon, as Grand Finalist and later Head Jury. Tap a photograph to open it in full.</p><h3>On the global stage</h3><div class="jr"><figure style="--r:1.064"><button type="button" class="shot" data-cap="Lead speaker on NRI taxation, Dubai"><img src="assets/g_dubai_b.webp" width="936" height="880" alt="Lead speaker on NRI taxation, Dubai" loading="lazy"><figcaption>Lead speaker on NRI taxation, Dubai</figcaption></button></figure><figure style="--r:0.564"><button type="button" class="shot" data-cap="Dubai"><img src="assets/g_dubai_a.webp" width="496" height="880" alt="Dubai" loading="lazy"></button></figure></div><div class="jr"><figure style="--r:0.563"><button type="button" class="shot" data-cap="CA Shubham Patel"><img src="assets/worldwall.webp" width="901" height="1600" alt="CA Shubham Patel" loading="lazy"></button></figure><figure style="--r:1.149"><button type="button" class="shot" data-cap="AI Innovation Summit, Delhi"><img src="assets/ais_0.webp" width="926" height="806" alt="AI Innovation Summit, Delhi" loading="lazy"><figcaption>AI Innovation Summit, Delhi</figcaption></button></figure></div><div class="jr"><figure style="--r:0.834"><button type="button" class="shot" data-cap="Nivesh Milan panel"><img src="assets/g_oman_1.webp" width="716" height="858" alt="Nivesh Milan panel" loading="lazy"><figcaption>Nivesh Milan panel</figcaption></button></figure><figure style="--r:0.811"><button type="button" class="shot" data-cap="Nivesh Milan, Oman"><img src="assets/oman_3.webp" width="404" height="498" alt="Nivesh Milan, Oman" loading="lazy"><figcaption>Nivesh Milan, Oman</figcaption></button></figure></div><div class="jr"><figure style="--r:1.500"><button type="button" class="shot" data-cap="Chief Guest Speaker for NRIs and HNIs, ITC Grand Central, Mumbai"><img src="assets/itc.webp" width="1600" height="1067" alt="Chief Guest Speaker for NRIs and HNIs, ITC Grand Central, Mumbai" loading="lazy"><figcaption>Chief Guest Speaker for NRIs and HNIs, ITC Grand Central, Mumbai</figcaption></button></figure><figure style="--r:0.807"><button type="button" class="shot" data-cap="On stage, Mumbai"><img src="assets/itcstage.webp" width="1118" height="1386" alt="On stage, Mumbai" loading="lazy"><figcaption>On stage, Mumbai</figcaption></button></figure></div><div class="jr"><figure style="--r:0.970"><button type="button" class="shot" data-cap="AI Innovation Summit 2025, Pune"><img src="assets/pune_3.webp" width="642" height="662" alt="AI Innovation Summit 2025, Pune" loading="lazy"><figcaption>AI Innovation Summit 2025, Pune</figcaption></button></figure></div><h3>AI summits and ICAI conferences</h3><div class="jr"><figure style="--r:1.422"><button type="button" class="shot" data-cap="AIS Summit, Vadodara 2025"><img src="assets/vadodara_3.webp" width="1118" height="786" alt="AIS Summit, Vadodara 2025" loading="lazy"><figcaption>AIS Summit, Vadodara 2025</figcaption></button></figure><figure style="--r:1.785"><button type="button" class="shot" data-cap="Panel, AI Innovation Summit 2025"><img src="assets/pune2_3.webp" width="932" height="522" alt="Panel, AI Innovation Summit 2025" loading="lazy"><figcaption>Panel, AI Innovation Summit 2025</figcaption></button></figure></div><div class="jr"><figure style="--r:1.305"><button type="button" class="shot" data-cap="GAIN Summit, Mumbai"><img src="assets/gain_4.webp" width="1216" height="932" alt="GAIN Summit, Mumbai" loading="lazy"><figcaption>GAIN Summit, Mumbai</figcaption></button></figure><figure style="--r:1.115"><button type="button" class="shot" data-cap="AICA Hackathon Grand Finalist"><img src="assets/pune_1.webp" width="930" height="834" alt="AICA Hackathon Grand Finalist" loading="lazy"><figcaption>AICA Hackathon Grand Finalist</figcaption></button></figure></div><div class="jr"><figure style="--r:1.115"><button type="button" class="shot" data-cap="Felicitation, AIS Summit"><img src="assets/vadodara_4.webp" width="774" height="694" alt="Felicitation, AIS Summit" loading="lazy"><figcaption>Felicitation, AIS Summit</figcaption></button></figure><figure style="--r:1.153"><button type="button" class="shot" data-cap="National Conference on AI"><img src="assets/gain_1.webp" width="680" height="590" alt="National Conference on AI" loading="lazy"><figcaption>National Conference on AI</figcaption></button></figure></div><div class="jr"><figure style="--r:1.829"><button type="button" class="shot" data-cap="National Conference, Bhopal: 500+ CAs"><img src="assets/bhopalbooks.webp" width="1328" height="726" alt="National Conference, Bhopal: 500+ CAs" loading="lazy"><figcaption>National Conference, Bhopal: 500+ CAs</figcaption></button></figure><figure style="--r:3.018"><button type="button" class="shot" data-cap="National Conference on AI, Vasai"><img src="assets/vasai_1.webp" width="1370" height="454" alt="National Conference on AI, Vasai" loading="lazy"><figcaption>National Conference on AI, Vasai</figcaption></button></figure></div><div class="jr"><figure style="--r:1.500"><button type="button" class="shot" data-cap="CA Shubham Patel"><img src="assets/podium.webp" width="1600" height="1067" alt="CA Shubham Patel" loading="lazy"></button></figure></div><h3>Across India</h3><div class="jr"><figure style="--r:0.836"><button type="button" class="shot" data-cap="In conversation, Vapi"><img src="assets/vapi_3.webp" width="940" height="1124" alt="In conversation, Vapi" loading="lazy"><figcaption>In conversation, Vapi</figcaption></button></figure><figure style="--r:0.692"><button type="button" class="shot" data-cap="Parul University"><img src="assets/parul_1.webp" width="888" height="1284" alt="Parul University" loading="lazy"><figcaption>Parul University</figcaption></button></figure></div><div class="jr"><figure style="--r:1.551"><button type="button" class="shot" data-cap="GenNext CMA AI Summit"><img src="assets/cma_0.webp" width="794" height="512" alt="GenNext CMA AI Summit" loading="lazy"><figcaption>GenNext CMA AI Summit</figcaption></button></figure><figure style="--r:0.922"><button type="button" class="shot" data-cap="Deltin Royale, Vapi"><img src="assets/vapi_1.webp" width="712" height="772" alt="Deltin Royale, Vapi" loading="lazy"><figcaption>Deltin Royale, Vapi</figcaption></button></figure></div><div class="jr"><figure style="--r:0.875"><button type="button" class="shot" data-cap="Surat"><img src="assets/surat_3.webp" width="406" height="464" alt="Surat" loading="lazy"><figcaption>Surat</figcaption></button></figure><figure style="--r:1.063"><button type="button" class="shot" data-cap="Ahmedabad"><img src="assets/ahd_1.webp" width="576" height="542" alt="Ahmedabad" loading="lazy"><figcaption>Ahmedabad</figcaption></button></figure></div><div class="jr"><figure style="--r:1.510"><button type="button" class="shot" data-cap="Startup Sphere, Bengaluru"><img src="assets/blr_0.webp" width="1262" height="836" alt="Startup Sphere, Bengaluru" loading="lazy"><figcaption>Startup Sphere, Bengaluru</figcaption></button></figure><figure style="--r:1.688"><button type="button" class="shot" data-cap="Full auditorium, Surat"><img src="assets/surat_6.webp" width="1256" height="744" alt="Full auditorium, Surat" loading="lazy"><figcaption>Full auditorium, Surat</figcaption></button></figure></div><div class="jr"><figure style="--r:3.224"><button type="button" class="shot" data-cap="WIRC of ICAI"><img src="assets/wirc.webp" width="1280" height="397" alt="WIRC of ICAI" loading="lazy"><figcaption>WIRC of ICAI</figcaption></button></figure></div><h3>Building Conso</h3><div class="jr"><figure style="--r:1.502"><button type="button" class="shot" data-cap="Conso pre-launch, ITC Grand Central, Mumbai"><img src="assets/consolaunch.webp" width="928" height="618" alt="Conso pre-launch, ITC Grand Central, Mumbai" loading="lazy"><figcaption>Conso pre-launch, ITC Grand Central, Mumbai</figcaption></button></figure><figure style="--r:1.379"><button type="button" class="shot" data-cap="Startup Mahakumbh, New Delhi, April 2025"><img src="assets/mahakumbh.webp" width="1238" height="898" alt="Startup Mahakumbh, New Delhi, April 2025" loading="lazy"><figcaption>Startup Mahakumbh, New Delhi, April 2025</figcaption></button></figure></div><div class="jr"><figure style="--r:1.731"><button type="button" class="shot" data-cap="Representing Conso in an interview"><img src="assets/gem.webp" width="1440" height="832" alt="Representing Conso in an interview" loading="lazy"><figcaption>Representing Conso in an interview</figcaption></button></figure></div></div></section>
+
+<style>
+.press{columns:3;column-gap:16px;margin-top:28px}.press .shot{display:block;width:100%;margin-bottom:16px;break-inside:avoid;border-radius:14px;overflow:hidden;box-shadow:0 14px 34px rgba(16,19,74,.12);background:#fff}
+.press img{width:100%;transition:transform .6s}.press .shot:hover img{transform:scale(1.07)}
+.vids,#posts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:18px;margin-top:36px;align-items:start}
+.vids article,#posts>*{display:block;overflow:hidden;border:1px solid var(--line);border-radius:24px;background:#fff;box-shadow:0 18px 40px rgba(61,43,245,.1)}
+.player{aspect-ratio:16/9;background:#10134A}.player iframe{width:100%;height:100%;border:0;display:block}
+.play{display:block;width:100%;height:100%;padding:0;border:0;background:none;cursor:pointer;position:relative}
+.play img,#posts img{width:100%;height:100%;aspect-ratio:16/9;object-fit:cover}
+.play i{position:absolute;left:50%;top:50%;translate:-50% -50%;width:68px;height:48px;border-radius:14px;background:#E00;transition:scale .2s}
+.play i::after{content:"";position:absolute;left:27px;top:14px;border-left:18px solid #fff;border-block:10px solid transparent}
+.play:hover i{scale:1.15}
+.player p{color:#fff;padding:20px;font-size:14px;display:grid;place-items:center;height:100%;text-align:center}
+.meta,#posts div{padding:18px 20px 22px}.vids h3,#posts h3{font-size:19px}.meta a,#posts small{display:block;margin-top:8px;font-size:13px;color:var(--blue)}
+#posts img{object-fit:contain;background:#F1F2FC}
+@media(max-width:760px){.press{columns:2;column-gap:10px}}
+</style>
+<section id="media" style="padding-top:0"><div class="wrap"><h2>In newspapers, podcasts and media</h2><p class="lead">Featured on AI, finance and taxation.</p><div class="press"><button type="button" class="shot" data-cap="The Hitavada: trust in the age of AI"><img src="assets/n_hita1.webp" width="584" height="778" alt="The Hitavada: trust in the age of AI" loading=lazy></button><button type="button" class="shot" data-cap="The Hitavada: CA Day 2025"><img src="assets/n_hita2.webp" width="1193" height="1600" alt="The Hitavada: CA Day 2025" loading=lazy></button><button type="button" class="shot" data-cap="Dainik Bhaskar: AI in tax assessment"><img src="assets/n_bhaskar.webp" width="768" height="732" alt="Dainik Bhaskar: AI in tax assessment" loading=lazy></button><button type="button" class="shot" data-cap="Divya Bhaskar: course at Daman"><img src="assets/n_daman.webp" width="954" height="723" alt="Divya Bhaskar: course at Daman" loading=lazy></button><button type="button" class="shot" data-cap="Gujarati press: AI lecture series, Surat"><img src="assets/n_surat.webp" width="1117" height="438" alt="Gujarati press: AI lecture series, Surat" loading=lazy></button></div></div></section>
+<section id="videos" style="padding-top:0"><div class="wrap"><h2>Podcast and videos</h2><div class="vids"><article class="rv"><div class="player"><button type="button" class="play" data-yt="YwYCGHJPHtA" aria-label="Play: Podcast: NRI Tax Saving Strategy Nobody Talks About"><img src="assets/yt_YwYCGHJPHtA.webp" width="960" height="540" alt="" loading="lazy"><i></i></button></div><div class="meta"><h3>Podcast: NRI Tax Saving Strategy Nobody Talks About</h3><a href="https://youtu.be/YwYCGHJPHtA">My Money Panda by Wealthy Nivesh, open on YouTube</a></div></article><article class="rv"><div class="player"><button type="button" class="play" data-yt="0t_1tuo_AAc" aria-label="Play: How NRIs can save tax on mutual fund gains in India: DTAA explained"><img src="assets/yt_0t_1tuo_AAc.webp" width="960" height="540" alt="" loading="lazy"><i></i></button></div><div class="meta"><h3>How NRIs can save tax on mutual fund gains in India: DTAA explained</h3><a href="https://youtu.be/0t_1tuo_AAc">Open on YouTube</a></div></article></div><div id="blog" hidden><h2 style="margin-top:80px">Articles and posts</h2><div id="posts"></div></div></div></section>
+
+<style>
+.contact{text-align:center;background:var(--grad);color:#fff}.contact .lead{color:#fff}.contact .btn.gold{background:#10134A}
+.contact .acts{justify-content:center}.contact h2{font-size:clamp(44px,9vw,120px)}
+footer{border-top:1px solid var(--line);padding:24px 0;text-align:center;font-size:13px;color:var(--mute)}
+dialog{border:0;background:transparent;color:#fff;margin:auto;max-width:94vw;max-height:94vh;text-align:center}
+dialog::backdrop{background:rgba(16,19,74,.94)}
+dialog img{max-height:80vh;width:auto;margin:auto;border-radius:12px;animation:zoom .45s ease-out}dialog p{margin:10px 0;font-size:14px}
+@keyframes zoom{from{transform:scale(.8);opacity:0}}
+.vis{height:76%}
+.duo,.lg{max-width:760px;margin-inline:auto}
+.duo{grid-template-columns:1fr 1fr;gap:18px 14px}.duo .wide{grid-column:1/-1;width:min(560px,100%);margin-inline:auto}
+figure.ph .shot{display:block;width:100%}figure.ph img{height:auto}
+.duo .tall img{width:auto;max-width:100%;height:320px;margin-inline:auto}.duo .tall{text-align:center}
+.lg{gap:20px 16px}.lg figcaption{text-align:center}.lg img{width:100%;aspect-ratio:1;object-fit:contain;box-shadow:none;border-radius:14px}
+.gemf figure{max-width:420px}
+@media(max-width:760px){.hero{min-height:640px}.vis{height:46%;top:84px}
+.duo{margin-top:30px}.duo .wide{width:92%}.duo .tall img{height:230px}figure.ph img{border-radius:14px}figure.ph figcaption{font-size:12px;line-height:1.45}
+.lg{grid-template-columns:1fr 1fr;gap:18px 12px;margin-top:28px}.gemf figure{max-width:300px;margin-inline:auto}}
+.hero .deg{white-space:normal;text-wrap:balance}.deg span{white-space:nowrap}
+@media(max-width:760px){.hero .deg{font-size:13px;line-height:1.6}}
+@media(min-width:1100px){.hero .deg{font-size:14px}.copy{width:min(660px,55vw)}}
+#next{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:19;width:58px;height:58px;border-radius:50%;border:1px solid rgba(255,255,255,.55);background:rgba(36,22,150,.88);color:#fff;font:700 10px/1 PJ,sans-serif;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;box-shadow:0 10px 30px rgba(20,10,90,.4);cursor:pointer}
+#next i{width:9px;height:9px;border:solid #63EBFF;border-width:0 2px 2px 0;rotate:45deg;animation:nudge 1.4s ease-in-out infinite}#next.up i{rotate:225deg;margin-top:5px}#next.up .t{font-size:0}#next.up .t::after{content:"Top";font-size:10px}
+.hero .cue{display:none}
+@media(max-width:760px){header{width:calc(100% - 16px);max-width:none;padding:4px;top:8px}nav{justify-content:space-between;gap:0}nav a{padding:8px 5px;font-size:11.5px}}
+@media(max-width:760px){.hero .copy{bottom:64px}}
+.vis img,.hero .vis img{filter:drop-shadow(0 16px 30px rgba(6,3,40,.45))}
+.vis::before{content:'';position:absolute;left:50%;top:40%;width:135%;aspect-ratio:1;translate:-50% -50%;border-radius:50%;background:radial-gradient(closest-side,rgba(130,170,255,.55),rgba(110,90,255,.22) 55%,transparent);pointer-events:none}
+@media(max-width:760px){.hero .vis{height:47%}}
+#fx{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+#sky{position:fixed;left:0;top:0;width:100%;height:100vh;z-index:15;pointer-events:none}
+.vis,.copy{z-index:2}.hero{touch-action:pan-y}
+.hero .aura{opacity:.85}
+@media(max-width:760px){.hero .copy{bottom:84px}.hero .vis{height:44%}.soc{width:56px;height:56px}}
+#next{bottom:calc(52px + env(safe-area-inset-bottom))}
+@media(max-width:760px){.hero .copy{bottom:96px}.hero .vis{height:43%}.soc{width:54px;height:54px}}
+.launch{height:180vh;height:180svh}.launch .hero{position:sticky;top:0}
+@media(prefers-reduced-motion:reduce){.launch{height:auto}.launch .hero{position:relative}}
+.nums b em{display:inline-block;height:1.15em;line-height:1.15;overflow:hidden;vertical-align:top;font-style:normal}.nums b em i{display:block;font-style:normal;white-space:pre}
+#wins{padding-top:40px}
+.nums b{white-space:nowrap}@media(max-width:760px){.nums b{font-size:clamp(28px,8.4vw,40px)}.nums div{padding:18px 14px}}
+</style>
+<section class="contact" id="contact"><div class="wrap"><h2>Let’s build what’s next</h2>
+<div class="acts"><a class="soc li" href="https://www.linkedin.com/in/ca-shubham-patel/" target="_blank" rel="noopener" title="Follow on LinkedIn"><svg role="img" aria-label="LinkedIn" viewBox="0 0 448 512" width="30" height="30" fill="currentColor"><path d="M100.3 448l-92.9 0 0-299.1 92.9 0 0 299.1zM53.8 108.1C24.1 108.1 0 83.5 0 53.8 0 39.5 5.7 25.9 15.8 15.8s23.8-15.8 38-15.8 27.9 5.7 38 15.8 15.8 23.8 15.8 38c0 29.7-24.1 54.3-53.8 54.3zM447.9 448l-92.7 0 0-145.6c0-34.7-.7-79.2-48.3-79.2-48.3 0-55.7 37.7-55.7 76.7l0 148.1-92.8 0 0-299.1 89.1 0 0 40.8 1.3 0c12.4-23.5 42.7-48.3 87.9-48.3 94 0 111.3 61.9 111.3 142.3l0 164.3-.1 0z"/></svg></a><a class="soc ig" href="https://www.instagram.com/ca.shubham.patel/" target="_blank" rel="noopener" title="Follow on Instagram"><svg role="img" aria-label="Instagram" viewBox="0 0 448 512" width="32" height="32" fill="currentColor"><path d="M224.3 141a115 115 0 1 0 -.6 230 115 115 0 1 0 .6-230zm-.6 40.4a74.6 74.6 0 1 1 .6 149.2 74.6 74.6 0 1 1 -.6-149.2zm93.4-45.1a26.8 26.8 0 1 1 53.6 0 26.8 26.8 0 1 1 -53.6 0zm129.7 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM399 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"/></svg></a></div><p class="mail">Contact me on <a href="mailto:shubham@conso.in">shubham@conso.in</a></p></div></div></section>
+<!-- LinkedIn and Instagram icons: Font Awesome Free, CC BY 4.0, fontawesome.com -->
+<footer>© 2026 CA Shubham Patel</footer>
+<dialog id="box"><img alt=""><p></p><button type="button" class="btn">Close</button></dialog>
+
+<script src="posts.js"></script>
+<script>
+const $=s=>document.querySelector(s),all=s=>document.querySelectorAll(s);
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* open the LinkedIn and Instagram apps: Android needs an intent link, iPhone a same-tab https link */
+if(window.top===window){const ua=navigator.userAgent,droid=/Android/i.test(ua),ios=/iPhone|iPad|iPod/i.test(ua);
+  if(droid||ios)all('.soc').forEach(a=>{const u=new URL(a.href);a.removeAttribute('target');
+    if(droid)a.href=`intent://${u.host}${u.pathname}#Intent;scheme=https;package=${a.classList.contains('li')?'com.linkedin.android':'com.instagram.android'};S.browser_fallback_url=${encodeURIComponent(u.href)};end`})}
+
+const vis=$('.vis');
+addEventListener('resize',()=>layout());
+
+/* AI circuit and particle network in the first screen; aircraft that takes off as you scroll */
+{const hero=$('.hero'),fx=$('#fx'),g=fx.getContext('2d'),sky=$('#sky'),s=sky.getContext('2d');
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let W=0,H=0,VW=0,VH=0,dots=[],sparks=[],traces=[],seen=true,px=-999,py=-999,last=0,p=0,prev=0,trail=[];
+let seed=11;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
+function size(c,x,w,h){const d=Math.min(2,devicePixelRatio||1);c.width=w*d;c.height=h*d;x.setTransform(d,0,0,d,0,0)}
+function fit(){
+  if(W===hero.clientWidth&&Math.abs(VH-innerHeight)<120)return;
+  W=hero.clientWidth;H=hero.clientHeight;VW=innerWidth;VH=innerHeight;size(fx,g,W,H);size(sky,s,VW,VH);
+  seed=11;const phone=W<=760;
+  dots=Array.from({length:phone?46:100},()=>{const x=rnd()*W,y=rnd()*H;return {x,y,hx:x,hy:y,vx:0,vy:0,a:rnd()*6.28,r:.6+rnd()*.8,c:rnd()<.22?'255,190,120':'120,225,255'}});
+  /* circuit traces running out from behind the portrait, with 45 degree bends like a chip */
+  const cx=phone?W*.5:W*.75,cy=phone?H*.3:H*.5,n=phone?18:28;
+  traces=Array.from({length:n},(_,i)=>{const dir=i%2?1:-1,row=(Math.floor(i/2)/(n/2-1)-.5),y0=cy+row*H*(phone?.3:.56),
+    x0=cx+dir*(phone?W*.18:W*.17),x1=x0+dir*(20+rnd()*W*.1),dy=row*(phone?70:130)+(rnd()-.5)*30,x2=x1+dir*Math.abs(dy),x3=x2+dir*(20+rnd()*W*(phone?.25:.2));
+    const pts=[[x0,y0],[x1,y0],[x2,y0+dy],[x3,y0+dy]],len=[0];for(let k=1;k<4;k++)len.push(len[k-1]+Math.hypot(pts[k][0]-pts[k-1][0],pts[k][1]-pts[k-1][1]));
+    return {pts,len,off:rnd(),sp:.06+rnd()*.05,run:i%3===0}})}
+const along=(t,d)=>{let k=1;while(k<3&&t.len[k]<d)k++;const q=(d-t.len[k-1])/(t.len[k]-t.len[k-1]||1);return [t.pts[k-1][0]+(t.pts[k][0]-t.pts[k-1][0])*q,t.pts[k-1][1]+(t.pts[k][1]-t.pts[k-1][1])*q]};
+function burst(x,y,n){for(let i=0;i<n;i++){const a=Math.random()*6.28,v=40+Math.random()*190;sparks.push({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v,l:1,c:Math.random()<.4?'255,200,130':'170,240,255'})}
+  if(sparks.length>420)sparks.splice(0,sparks.length-420)}
+function point(cx,cy,n){const r=hero.getBoundingClientRect(),x=cx-r.left,y=cy-r.top;if(y<0||y>H)return;px=x;py=y;last=performance.now();burst(x,y,n)}
+hero.addEventListener('pointermove',e=>{if(e.pointerType==='mouse')point(e.clientX,e.clientY,3)});
+hero.addEventListener('pointerdown',e=>{if(e.pointerType==='mouse')point(e.clientX,e.clientY,34)});
+hero.addEventListener('touchstart',e=>point(e.touches[0].clientX,e.touches[0].clientY,34),{passive:true});
+hero.addEventListener('touchmove',e=>point(e.touches[0].clientX,e.touches[0].clientY,4),{passive:true});
+function ring(t){
+  const h=hero.getBoundingClientRect(),r=vis.getBoundingClientRect();
+  const x=r.left-h.left+r.width/2,y=r.top-h.top+r.height*.45,R=Math.min(r.height*(W>760?.37:.46),W*.4);
+  const arc=(rad,a,b,col,wd)=>{g.strokeStyle=col;g.lineWidth=wd;g.beginPath();g.arc(x,y,rad,a,b);g.stroke()};
+  const disc=g.createRadialGradient(x,y,R*.2,x,y,R);disc.addColorStop(0,'rgba(90,150,255,.06)');disc.addColorStop(1,'rgba(90,200,255,.22)');g.fillStyle=disc;g.beginPath();g.arc(x,y,R,0,7);g.fill();
+  arc(R,0,7,'rgba(150,215,255,.6)',1.4);
+  for(let i=0;i<90;i++){const a=i/90*6.2832,len=i%15===0?11:5;g.strokeStyle=`rgba(160,220,255,${i%15===0?.7:.3})`;g.lineWidth=1;g.beginPath();g.moveTo(x+Math.cos(a)*(R+7),y+Math.sin(a)*(R+7));g.lineTo(x+Math.cos(a)*(R+7+len),y+Math.sin(a)*(R+7+len));g.stroke()}
+  const a=t*.28;g.lineCap='round';
+  for(const [off,span,col] of [[0,1.5,'110,240,255'],[3.1416,.8,'255,190,110']]){arc(R,a+off,a+off+span,`rgba(${col},.22)`,11);arc(R,a+off,a+off+span,`rgba(${col},.95)`,3.2)}
+  g.lineCap='butt'}
+function field(t,dt){
+  g.clearRect(0,0,W,H);g.globalCompositeOperation='lighter';ring(t);
+  for(const tr of traces){g.strokeStyle='rgba(120,200,255,.2)';g.lineWidth=1;g.beginPath();tr.pts.forEach((q,i)=>g[i?'lineTo':'moveTo'](q[0],q[1]));g.stroke();
+    const end=tr.pts[3];g.strokeStyle='rgba(140,230,255,.55)';g.beginPath();g.arc(end[0],end[1],2.6,0,7);g.stroke();
+    if(!tr.run)continue;const total=tr.len[3],head=((t*tr.sp+tr.off)%1)*(total+60);
+    for(let k=0;k<14;k++){const d=head-k*4;if(d<0||d>total)continue;const q=along(tr,d);g.fillStyle=`rgba(130,240,255,${.95*(1-k/14)})`;g.fillRect(q[0]-1.2,q[1]-1.2,2.4,2.4)}}
+  const live=performance.now()-last<900,reach=W<=760?62:92;
+  for(const d of dots){const tx=d.hx,ty=d.hy;
+    d.vx+=(tx-d.x)*2.2*dt;d.vy+=(ty-d.y)*2.2*dt;
+    if(live){const ex=d.x-px,ey=d.y-py,m=Math.hypot(ex,ey);if(m<130&&m>1){const f=(1-m/130)*1500*dt;d.vx+=ex/m*f;d.vy+=ey/m*f}}
+    d.vx*=Math.pow(.12,dt);d.vy*=Math.pow(.12,dt);d.x+=d.vx*dt;d.y+=d.vy*dt}
+  for(const d of dots){g.fillStyle=`rgba(${d.c},.55)`;g.beginPath();g.arc(d.x,d.y,d.r,0,7);g.fill()}
+  sparks=sparks.filter(q=>q.l>0);
+  for(const q of sparks){q.l-=dt*1.15;q.vx*=Math.pow(.2,dt);q.vy*=Math.pow(.2,dt);q.x+=q.vx*dt;q.y+=q.vy*dt;if(q.l<=0)continue;
+    g.strokeStyle=`rgba(${q.c},${q.l})`;g.lineWidth=1.6*q.l+.4;g.beginPath();g.moveTo(q.x,q.y);g.lineTo(q.x-q.vx*.06,q.y-q.vy*.06);g.stroke()}
+  g.globalCompositeOperation='source-over';
+}
+/* airliner, side view, nose to the right; drawn 200 units long */
+const shape=d=>new Path2D(d);
+const BODY=shape('M-92 -6 C-60 -13 40 -14 70 -12 C88 -10 100 -3 100 1 C100 6 88 10 66 11 L-40 11 C-62 9 -82 4 -98 -3 Z');
+const FIN=shape('M-70 -10 L-96 -46 L-80 -46 L-44 -11 Z'),STAB=shape('M-72 -1 L-100 9 L-88 10 L-52 2 Z'),WING=shape('M10 3 L-34 36 L-18 36 L32 5 Z'),WINGF=shape('M6 -10 L-18 -24 L-10 -24 L24 -11 Z');
+function plane(x,y,k,a,gear,t){
+  s.save();s.translate(x,y);s.rotate(a);s.scale(k,k);
+  s.shadowColor='rgba(14,10,70,.55)';s.shadowBlur=12;s.shadowOffsetY=5;
+  s.fillStyle='#8FA6E8';s.fill(WINGF);
+  const gr=s.createLinearGradient(0,-14,0,12);gr.addColorStop(0,'#FFFFFF');gr.addColorStop(.6,'#DCE6FF');gr.addColorStop(1,'#8EA0E0');
+  s.fillStyle=gr;s.fill(BODY);s.shadowBlur=0;s.shadowOffsetY=0;s.strokeStyle='#3B4AA8';s.lineWidth=1.2;s.stroke(BODY);s.fillStyle='#FF8A65';s.fill(FIN);s.fillStyle='#B9C8F5';s.fill(STAB);
+  if(gear>.02){s.strokeStyle='#C9D4FF';s.fillStyle='#0D0A3A';s.lineWidth=2;for(const gx of [-12,66]){s.beginPath();s.moveTo(gx,9);s.lineTo(gx,9+13*gear);s.stroke();s.beginPath();s.arc(gx,10+14*gear,4.5*gear,0,7);s.fill();s.stroke()}}
+  s.fillStyle='#A9BBF2';s.fill(WING);
+  s.fillStyle='#5D6FC4';s.beginPath();s.ellipse(8,20,16,6.5,0,0,7);s.fill();s.fillStyle='#22185E';s.beginPath();s.ellipse(23,20,2.4,6,0,0,7);s.fill();
+  s.fillStyle='#2A2A86';for(let i=-52;i<66;i+=8)s.fillRect(i,-5,3.6,3.6);s.beginPath();s.moveTo(78,-9);s.quadraticCurveTo(88,-7,93,-2);s.lineTo(79,-2);s.fill();
+  if((t*1.4)%1<.18){s.shadowColor='#FF5A5A';s.shadowBlur=14;s.fillStyle='#FF6B6B';s.beginPath();s.arc(-88,-46,3,0,7);s.fill()}
+  s.restore()}
+const ease=q=>q*q*(3-2*q),clamp=q=>Math.max(0,Math.min(1,q)),mix=(a,b,q)=>a+(b-a)*q;
+const ROLL=2,CRUISE=3.6,LEAVE=3.6,GONE=5.2;/* flight stages; the whole flight fits in the first screen */
+function flight(t,dt){
+  const want=clamp(scrollY/(VH*.8))*GONE;p+=(want-p)*(still?1:Math.min(1,dt*6));if(Math.abs(want-p)<.002)p=want;
+  s.clearRect(0,0,VW,VH);if(p>=GONE-.01)return;
+  const phone=VW<=760,k=phone?.6:.95,strip=phone?34:46,ground=VH-strip-(phone?6:8);
+  const fade=1-clamp((p-ROLL-.15)/.5);
+  if(fade>0){s.globalAlpha=fade;s.fillStyle='rgba(12,9,48,.9)';s.fillRect(0,VH-strip,VW,strip);
+    s.fillStyle='rgba(120,220,255,.8)';s.fillRect(0,VH-strip,VW,1.2);
+    const roll=Math.min(p,ROLL),shift=(roll*roll*700+(still?0:t*5))%46,len=16+roll*9;
+    for(let x=-shift;x<VW+46;x+=46){s.fillStyle='rgba(255,255,255,.8)';s.fillRect(x,VH-strip*.48,len,2.5);s.fillStyle='rgba(255,200,110,.95)';s.fillRect(x+10,VH-5,5,2.5)}
+    s.globalAlpha=1}
+  let x,y,ang=0,scale=k,gear=1,power=0;
+  if(p<ROLL){const q=p/ROLL;x=VW*(phone?.2:.1)+VW*(phone?.34:.42)*q*q;y=ground;ang=-ease(clamp((q-.88)/.12))*.2;power=q}
+  else if(p<CRUISE){const q=(p-ROLL)/(CRUISE-ROLL),x0=VW*(phone?.54:.52);
+    x=mix(x0,VW*.46,ease(q));y=mix(ground,VH*.2,ease(q));ang=-mix(.2,.42,ease(clamp(q/.3)))*(1-ease(clamp((q-.65)/.35))*.8);
+    scale=k*(1+q*.2);gear=1-clamp((q-.2)/.35);power=1}
+  else if(p<LEAVE){const q=(p-CRUISE)/(LEAVE-CRUISE);x=mix(VW*.46,VW*.66,q);y=VH*.2-Math.sin(q*3.1416)*VH*.035;ang=-.08-Math.cos(q*3.1416)*.07;scale=k*1.2;gear=0;power=.8}
+  else{const q=ease((p-LEAVE)/(GONE-LEAVE));x=mix(VW*.46,VW+200,q);y=mix(VH*.2,VH*.02,q);ang=-mix(.084,.36,q);scale=k*mix(1.2,.9,q);gear=0;power=1}
+  if(p>ROLL-.01&&!still)y+=Math.sin(t*2.2)*2.5;
+  const ux=Math.cos(ang),uy=Math.sin(ang);
+  if(power>.15){const L=(phone?150:300)*power,tx=x-ux*94*scale,ty=y-uy*94*scale,gr=s.createLinearGradient(tx,ty,tx-ux*L,ty-uy*L);
+    gr.addColorStop(0,'rgba(90,160,255,.75)');gr.addColorStop(.5,'rgba(130,110,255,.3)');gr.addColorStop(1,'rgba(130,110,255,0)');
+    s.strokeStyle=gr;s.lineCap='round';for(const off of [-3,7]){s.lineWidth=3;s.beginPath();s.moveTo(tx-uy*off,ty+ux*off);s.lineTo(tx-ux*L-uy*off,ty-uy*L+ux*off);s.stroke()}}
+  plane(x,y-(gear>.02?23*scale:0),scale,ang,gear,t)}
+function frame(now){const dt=prev?Math.max(0,Math.min(.05,(now-prev)/1000)):.016;prev=now;const t=now/1000;if(seen)field(still?2:t,still?0:dt);flight(t,dt)}
+window.fxFrame=frame;window.fxBurst=burst;window.fxPoint=point;
+function loop(now){if(!window.fxManual)frame(now);requestAnimationFrame(loop)}
+new IntersectionObserver(e=>seen=e[0].isIntersecting).observe(hero);
+addEventListener('resize',fit);fit();requestAnimationFrame(loop);}
+
+const roles=[...document.querySelectorAll('.swap span')];let ri=0;
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches)setInterval(()=>{roles.forEach(r=>r.classList.remove('out'));roles[ri].classList.replace('on','out');ri=(ri+1)%roles.length;roles[ri].classList.add('on')},3200);
+
+/* profile words light up as you read */
+const words=[];all('.say p').forEach(p=>{const t=p.textContent.split(' ');p.textContent='';t.forEach(w=>{const s=document.createElement('span');s.textContent=w;p.append(s,' ');words.push(s);if(calm)s.className='lit'})});
+
+/* posts */
+(window.POSTS||[]).forEach(p=>{const a=document.createElement(p.link?'a':'article');if(p.link)a.href=p.link;const i=document.createElement('img');i.src=p.image;i.alt=p.title;i.loading='lazy';const d=document.createElement('div');[['h3',p.title],['p',p.text],['small',p.tag]].forEach(([t,v])=>{if(v){const x=document.createElement(t);x.textContent=v;d.append(x)}});a.append(i,d);$('#posts').append(a);$('#blog').hidden=false});
+
+/* photo wall and viewer */
+all('.set').forEach(s=>{if(calm)return;const c=s.cloneNode(true);c.setAttribute('aria-hidden','true');c.querySelectorAll('button').forEach(b=>b.tabIndex=-1);s.after(c)});
+const box=$('#box');
+document.addEventListener('click',e=>{const s=e.target.closest('.shot');if(s){const i=s.querySelector('img');box.querySelector('img').src=i.src;box.querySelector('img').alt=i.alt;box.querySelector('p').textContent=s.dataset.cap;box.showModal()}else if(e.target===box||e.target.closest('#box button'))box.close()});
+
+/* reveal, counters */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const t=e.target;io.unobserve(t);t.classList.remove('off');}),{threshold:.15});
+all('.rv').forEach(e=>{if(!calm&&e.getBoundingClientRect().top>innerHeight){e.classList.add('off');io.observe(e)}});
+
+/* scroll: progress, active menu, sideways speaking track */
+const stage=$('#stage'),track=$('#track');let run=0;
+function layout(){if(calm)return;run=Math.max(0,track.scrollWidth-innerWidth);stage.style.height=run+innerHeight+'px';scroll()}
+function scroll(){const h=document.documentElement;$('#bar').style.transform=`scaleX(${h.scrollTop/(h.scrollHeight-h.clientHeight)})`;
+  if(!calm){const k=Math.min(1,Math.max(0,-stage.getBoundingClientRect().top/(run||1)));track.style.transform=`translateX(${-k*run}px)`}
+  if(!calm){
+    const y=h.scrollTop,v=innerHeight;
+    all('[data-k]').forEach(e=>{const r=e.parentNode.getBoundingClientRect(),p=Math.min(1,Math.max(0,(v-r.top)/(v+r.height)));e.style.transform=`translateX(${-(+e.dataset.k<0?p:1-p)*Math.max(0,e.scrollWidth-innerWidth)}px)`});
+    const say=$('.say').getBoundingClientRect(),k=Math.min(1,Math.max(0,(v*.85-say.top)/(say.height+v*.25))),n=Math.round(k*words.length);words.forEach((w,i)=>w.classList.toggle('lit',i<n));
+        const sh=$('.shelf').getBoundingClientRect(),o=Math.min(1,Math.max(0,(v*.9-sh.top)/(v*.55)));$('.shelf').style.setProperty('--open',(1-o).toFixed(3));
+  }
+  $('#next').classList.toggle('up',h.scrollTop+innerHeight>h.scrollHeight-80);
+  let cur='';all('section[id]').forEach(s=>{if(s.getBoundingClientRect().top<innerHeight*.45)cur=s.id});
+  all('nav a').forEach(a=>{const on=a.hash==='#'+cur;if(on&&!a.classList.contains('on')){const n=a.parentNode;n.scrollTo({left:a.offsetLeft-n.clientWidth/2+a.clientWidth/2,behavior:'smooth'})}a.classList.toggle('on',on)})}
+$('#next').addEventListener('click',()=>{const n=$('#next').classList.contains('up')?0:[...document.querySelectorAll('section[id]')].map(s=>s.getBoundingClientRect().top+scrollY).find(y=>y>scrollY+40);if(n!==undefined)scrollTo({top:n,behavior:calm?'auto':'smooth'})});
+addEventListener('scroll',scroll,{passive:true});addEventListener('load',layout);layout();
+
+/* rolling numbers: each digit spins like a meter when the card is properly on screen */
+all('.nums b[data-n]').forEach(b=>{const text=b.textContent;b.textContent='';b.setAttribute('role','img');b.setAttribute('aria-label',text);
+  const reels=[];[...text].forEach(ch=>{const cell=document.createElement('em'),reel=document.createElement('i');
+    if(/\d/.test(ch)){const turns=2+(reels.length%2),n=turns*10+ +ch;reel.textContent=Array.from({length:n+1},(_,k)=>k%10).join('\n');reels.push([reel,n])}else reel.textContent=ch;
+    cell.append(reel);b.append(cell)});
+  const roll=on=>reels.forEach(([reel,n],k)=>{reel.style.transition=on?`transform ${1.8+k*.3}s cubic-bezier(.18,.75,.2,1)`:'none';reel.style.transform=on?`translateY(${-n*1.15}em)`:'none'});
+  new IntersectionObserver(e=>{if(e[0].intersectionRatio>=.9)roll(true)},{threshold:.9,rootMargin:'0px 0px -18% 0px'}).observe(b);
+  new IntersectionObserver(e=>{if(!e[0].isIntersecting)roll(false)}).observe(b)});
+</script>
+</body>
+</html>
